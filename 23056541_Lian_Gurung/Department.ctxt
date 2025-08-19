@@ -1,0 +1,20 @@
+#BlueJ class context
+comment0.target=Department
+comment0.text=\r\n\ Write\ a\ description\ of\ sub\ class\ department\ here.\r\n\r\n\ @author\ (23056541\ Lian\ Gurung)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=Store_id\ Store_name\ Location\ Opening_hour\ Total_sales\ Total_discount\ Product_name\ Marked_price\ isInSales
+comment1.target=Department(int,\ java.lang.String,\ java.lang.String,\ java.lang.String,\ double,\ double,\ java.lang.String,\ double,\ boolean)
+comment2.params=
+comment2.target=java.lang.String\ getProductName()
+comment3.params=
+comment3.target=double\ getMarkedPrice()
+comment4.params=
+comment4.target=boolean\ getIsInSales()
+comment5.params=
+comment5.target=double\ getSellingPrice()
+comment6.params=Marked_price
+comment6.target=void\ setMarkedPrice(double)
+comment7.params=isInSales\ Marked_price
+comment7.target=void\ calculateDiscountPrice(boolean,\ double)
+comment8.params=
+comment8.target=void\ displayDepartmentDetails()
+numComments=9
